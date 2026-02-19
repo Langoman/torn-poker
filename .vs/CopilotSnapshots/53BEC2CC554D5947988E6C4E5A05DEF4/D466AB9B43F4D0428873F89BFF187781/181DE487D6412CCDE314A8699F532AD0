@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+class ThinkController
+{
+    // Adicione parâmetros para pot e callAmount conforme necessário
+    public static void Think(Self player, float pot = 0, float callAmount = 0)
+    {
+        Console.WriteLine("Starting ThinkController");
+        if (player.State == GameState.State.Preflop)
+        {
+            Console.WriteLine("Preflop thinking...");
+            player.decision = PreflopThinker.Think(player);
+        }
+        else {
+            Console.WriteLine("GameState is post-flop, starting Postflop thinker...");
+            player.decision = PostflopThinker.Think(player, pot, callAmount);
+        }
+    }
+}

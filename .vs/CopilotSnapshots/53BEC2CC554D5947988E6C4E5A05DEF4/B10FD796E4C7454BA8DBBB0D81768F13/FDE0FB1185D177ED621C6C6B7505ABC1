@@ -1,0 +1,42 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Au; // LibreAutomate
+using Au.Types;
+
+class ClickHandler
+{
+    // Click at absolute screen coordinates
+    public static void ClickAt(int x, int y)
+    {
+        A.MouseMove(x, y);
+        A.MouseClick();
+    }
+
+    // Click at center of RECT
+    public static void ClickRect(RECT r)
+    {
+        int cx = (r.left + r.right) / 2;
+        int cy = (r.top + r.bottom) / 2;
+        ClickAt(cx, cy);
+    }
+
+    // Double click
+    public static void DoubleClickRect(RECT r)
+    {
+        int cx = (r.left + r.right) / 2;
+        int cy = (r.top + r.bottom) / 2;
+        A.MouseMove(cx, cy);
+        A.MouseClick(2);
+    }
+
+    // Move mouse to rect (no click)
+    public static void MoveToRect(RECT r)
+    {
+        int cx = (r.left + r.right) / 2;
+        int cy = (r.top + r.bottom) / 2;
+        A.MouseMove(cx, cy);
+    }
+}

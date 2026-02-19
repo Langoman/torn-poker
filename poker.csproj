@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows10.0.26100.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>bomb_icon_171291.ico</ApplicationIcon>
+    <Platforms>AnyCPU;x64</Platforms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="bomb_icon_171291.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CasinoSuite.Poker" Version="1.0.0" />
+    <PackageReference Include="GameOverlay.Net" Version="4.3.1" />
+    <PackageReference Include="LibreAutomate" Version="1.15.0" />
+    <PackageReference Include="Spectre.Console" Version="0.54.0" />
+    <PackageReference Include="Tesseract" Version="5.2.0" />
+    <PackageReference Include="Tesseract.Drawing" Version="5.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Properties\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Charm">
+      <HintPath>Charm.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

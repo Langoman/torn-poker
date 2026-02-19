@@ -1,0 +1,44 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Tesseract;
+using DeckOfCardsLibrary;
+using Au.Types;
+
+// Simple OCR adapter using Tesseract. Assumes tessdata is available in ./tessdata
+class TesseractTableOcr
+{
+    private readonly TesseractEngine _engine;
+
+    public TesseractTableOcr(string tessdataPath = "./tessdata", string language = "eng")
+    {
+        _engine = new TesseractEngine(tessdataPath, language, EngineMode.Default);
+    }
+
+    public string Recognize(Bitmap bmp)
+    {
+        using var pix = PixConverter.ToPix(bmp);
+        using var page = _engine.Process(pix);
+        return page.GetText();
+    }
+
+    public int RecognizeInt(Bitmap bmp)
+    {
+        var txt = Recognize(bmp);
+        if (int.TryParse(new string(txt.Where(c => char.IsDigit(c)).ToArray()), out int v)) return v;
+        return 0;
+    }
+
+    // Recognize rank string (e.g. "A", "K", "10", "2") optimized by whitelisting chars
+    public string RecognizeRank(Bitmap bmp)
+    {
+        using var pix = PixConverter.ToPix(bmp);
+        var ocrEngine = _engine;
+        using var page = ocrEngine.Process(pix, PageSegMode.SingleChar);
+        var txt = page.GetText();
+        return txt.Trim();
+    }
+}

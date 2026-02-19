@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+class Scraper
+{
+    // Capture a rectangle area from the primary screen. Coordinates are in screen pixels.
+    public static Bitmap CaptureRect(Rectangle area)
+    {
+        var bmp = new Bitmap(area.Width, area.Height, System.Drawing.Imaging.PixelFormat.Format24bppRgb);
+        using (var g = Graphics.FromImage(bmp))
+        {
+            g.CopyFromScreen(area.Left, area.Top, 0, 0, area.Size, CopyPixelOperation.SourceCopy);
+        }
+        return bmp;
+    }
+
+    // Capture the full primary screen
+    public static Bitmap CaptureScreen()
+    {
+        var screenBounds = System.Windows.Forms.Screen.PrimaryScreen.Bounds;
+        return CaptureRect(screenBounds);
+    }
+}

@@ -1,0 +1,30 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Diagnostics.Metrics;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using PokerLibrary;
+using DeckOfCardsLibrary;
+
+class Program
+{
+    public static void Main(string[] args)
+    {
+        Console.WriteLine("Initializing...");
+        Self bot = new Self();
+        Card c1 = new Card(Card.Rank.Five, Card.Suit.Spades);
+        Card c2 = new Card(Card.Rank.Five, Card.Suit.Hearts);
+        bot.Hand.Add(c1);
+        bot.Hand.Add(c2);
+        Console.WriteLine("Bot initialized!");
+
+        float pot = 100f; // Exemplo de pote
+        float callAmount = 20f; // Exemplo de valor para pagar
+
+        while (true) {
+            ThinkController.Think(bot, pot, callAmount);
+            Console.WriteLine(bot.decision);
+        }
+    }
+}

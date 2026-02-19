@@ -1,0 +1,69 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Au.Types;
+using System.Drawing;
+
+class TableCardSearcher
+{
+    public RECT cardArea { get; set; }
+    public RECT suitArea { get; set; }
+    public RECT rankArea { get; set; }
+
+    public TableCardSearcher(int c)//todo
+    {
+        switch (c) {
+            case 0:
+                cardArea = RECT.FromLTRB(330,568,384,641);
+                suitArea = RECT.FromLTRB(345,583,358,600);
+                rankArea = RECT.FromLTRB(358,608,379,638);
+                break;
+            case 1:
+                cardArea = RECT.FromLTRB(400,568,454,641);
+                suitArea = RECT.FromLTRB(415,583,428,600);
+                rankArea = RECT.FromLTRB(428,608,449,638);
+                break;
+            case 2:
+                cardArea = RECT.FromLTRB(470,568,524,641);
+                suitArea = RECT.FromLTRB(485,583,498,600);
+                rankArea = RECT.FromLTRB(498,608,519,638);
+                break;
+            case 3:
+                cardArea = RECT.FromLTRB(540,568,594,641);
+                suitArea = RECT.FromLTRB(555,583,568,600);
+                rankArea = RECT.FromLTRB(568,608,589,638);
+                break;
+            case 4:
+                cardArea = RECT.FromLTRB(610,568,664,641);
+                suitArea = RECT.FromLTRB(625,583,638,600);
+                rankArea = RECT.FromLTRB(638,608,659,638);
+                break;
+            default:
+                cardArea = RECT.FromLTRB(0,0,0,0);
+                suitArea = RECT.FromLTRB(0,0,0,0);
+                rankArea = RECT.FromLTRB(0,0,0,0);
+                break;
+        }
+    }
+
+    // Returns the captured bitmap of the whole card area (for OCR and color detection)
+    public Bitmap CaptureCardBitmap()
+    {
+        var r = new Rectangle(cardArea.left, cardArea.top, cardArea.width, cardArea.height);
+        return Scraper.CaptureRect(r);
+    }
+
+    public Bitmap CaptureSuitBitmap()
+    {
+        var r = new Rectangle(suitArea.left, suitArea.top, suitArea.width, suitArea.height);
+        return Scraper.CaptureRect(r);
+    }
+
+    public Bitmap CaptureRankBitmap()
+    {
+        var r = new Rectangle(rankArea.left, rankArea.top, rankArea.width, rankArea.height);
+        return Scraper.CaptureRect(r);
+    }
+}

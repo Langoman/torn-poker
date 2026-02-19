@@ -1,0 +1,40 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using PokerLibrary;
+using DeckOfCardsLibrary;
+
+class PostflopThinker
+{
+    public static Self.Options Think(Self bot)
+    {
+        bot.handStrength = AnalyzeHand(bot);//todo
+        return Self.Options.Call;
+    }
+
+    public static Self.HandStrength AnalyzeHand(Self bot)
+    {
+        var bestHand = PokerHand.getBestHand(bot.Hand);
+        List<Card> lowPair = new List<Card>();
+        lowPair.Add(new Card(Card.Rank.Six, Card.Suit.Spades));
+        lowPair.Add(new Card(Card.Rank.Six, Card.Suit.Hearts)); //qualquer mão melhor que 66 é média
+        if (!(bool)bestHand.winsAgainst(PokerHand.getBestHand(lowPair))) //se a mão não ganhar de um par de 6, retorna mão fraca
+        {
+            return Self.HandStrength.Weak;
+        }
+        else if(bestHand.handRank < PokerHand.HandRank.TwoPair)
+        {
+            return Self.HandStrength.Medium;
+        }
+        else if(bestHand.handRank < PokerHand.HandRank.Straight)
+        {
+            return Self.HandStrength.Strong;
+        }
+        else
+        {
+            return Self.HandStrength.VeryStrong;
+        }
+    }
+}

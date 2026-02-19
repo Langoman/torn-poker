@@ -1,0 +1,75 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "poker/1.0.0": {
+        "dependencies": {
+          "CasinoSuite.Poker": "1.0.0",
+          "Spectre.Console": "0.54.0"
+        },
+        "runtime": {
+          "poker.dll": {}
+        }
+      },
+      "CasinoSuite.Poker/1.0.0": {
+        "dependencies": {
+          "DeckOfPlayingCards": "1.1.1"
+        },
+        "runtime": {
+          "lib/net7.0/PokerLibrary.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DeckOfPlayingCards/1.1.1": {
+        "runtime": {
+          "lib/net7.0/DeckOfCardsLibrary.dll": {
+            "assemblyVersion": "1.1.1.0",
+            "fileVersion": "1.1.1.0"
+          }
+        }
+      },
+      "Spectre.Console/0.54.0": {
+        "runtime": {
+          "lib/net8.0/Spectre.Console.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.54.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "poker/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CasinoSuite.Poker/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DQnisNez7qJzF1MNf/zeIWdzPkP1DxxRkNR9mc7NO8A3waPH/x93m8EAUPgQu1HCqZe/3Kp72Jr2hROsTMsNvA==",
+      "path": "casinosuite.poker/1.0.0",
+      "hashPath": "casinosuite.poker.1.0.0.nupkg.sha512"
+    },
+    "DeckOfPlayingCards/1.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lSA8agM3SkbhpuSMZ8r/yCijoNE5qIc8p4QsqrwbAuaslObj8+Q71RALTjPA+p2AcA2F2hTZLTn0qVEmhUg+8A==",
+      "path": "deckofplayingcards/1.1.1",
+      "hashPath": "deckofplayingcards.1.1.1.nupkg.sha512"
+    },
+    "Spectre.Console/0.54.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-StDXCFayfy0yB1xzUHT2tgEpV1/HFTiS4JgsAQS49EYTfMixSwwucaQs/bIOCwXjWwIQTMuxjUIxcB5XsJkFJA==",
+      "path": "spectre.console/0.54.0",
+      "hashPath": "spectre.console.0.54.0.nupkg.sha512"
+    }
+  }
+}

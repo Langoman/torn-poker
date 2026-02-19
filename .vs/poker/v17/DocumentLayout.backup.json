@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\scraper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:scraper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\self.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:self.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\ocr\\libreautomatesuitdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:ocr\\libreautomatesuitdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\ocr\\tableocrimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:ocr\\tableocrimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\ocr\\itableocr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:ocr\\itableocr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\overlay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:overlay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\tableupdater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:tableupdater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\simplerbot\\coords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:simplerbot\\coords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\clickhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:clickhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|d:\\drive2\\desktop2\\arquivos\\pokermonstro\\pokerprodu\u00E7\u00E3o\\poker\\buttonsearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D6AE14B-A3B7-4C41-B8C3-470FD2331FF1}|poker.csproj|solutionrelative:buttonsearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Scraper.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Scraper.cs",
+              "RelativeDocumentMoniker": "Scraper.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Scraper.cs",
+              "RelativeToolTip": "Scraper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T23:58:43.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITableOcr.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Ocr\\ITableOcr.cs",
+              "RelativeDocumentMoniker": "Ocr\\ITableOcr.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Ocr\\ITableOcr.cs",
+              "RelativeToolTip": "Ocr\\ITableOcr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T23:09:02.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Self.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Self.cs",
+              "RelativeDocumentMoniker": "Self.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Self.cs",
+              "RelativeToolTip": "Self.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:35:32.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TableUpdater.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\TableUpdater.cs",
+              "RelativeDocumentMoniker": "TableUpdater.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\TableUpdater.cs",
+              "RelativeToolTip": "TableUpdater.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:32:36.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Overlay.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Overlay.cs",
+              "RelativeDocumentMoniker": "Overlay.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Overlay.cs",
+              "RelativeToolTip": "Overlay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:27:48.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibreAutomateSuitDetector.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Ocr\\LibreAutomateSuitDetector.cs",
+              "RelativeDocumentMoniker": "Ocr\\LibreAutomateSuitDetector.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Ocr\\LibreAutomateSuitDetector.cs",
+              "RelativeToolTip": "Ocr\\LibreAutomateSuitDetector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:16:54.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ButtonSearcher.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\ButtonSearcher.cs",
+              "RelativeDocumentMoniker": "ButtonSearcher.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\ButtonSearcher.cs",
+              "RelativeToolTip": "ButtonSearcher.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:02:59.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TableOcrImpl.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Ocr\\TableOcrImpl.cs",
+              "RelativeDocumentMoniker": "Ocr\\TableOcrImpl.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Ocr\\TableOcrImpl.cs",
+              "RelativeToolTip": "Ocr\\TableOcrImpl.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAswM4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:57:23.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClickHandler.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\ClickHandler.cs",
+              "RelativeDocumentMoniker": "ClickHandler.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\ClickHandler.cs",
+              "RelativeToolTip": "ClickHandler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwCIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T14:38:02.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Coords.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\simplerbot\\Coords.cs",
+              "RelativeDocumentMoniker": "simplerbot\\Coords.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\simplerbot\\Coords.cs",
+              "RelativeToolTip": "simplerbot\\Coords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:02:41.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Drive2\\Desktop2\\Arquivos\\POKERMONSTRO\\pokerprodu\u00E7\u00E3o\\poker\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwGcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:42:44.983Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

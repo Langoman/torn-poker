@@ -1,0 +1,190 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "poker/1.0.0": {
+        "dependencies": {
+          "CasinoSuite.Poker": "1.0.0",
+          "LibreAutomate": "1.15.0",
+          "Spectre.Console": "0.54.0",
+          "Tesseract": "5.2.0",
+          "Tesseract.Drawing": "5.2.0"
+        },
+        "runtime": {
+          "poker.dll": {}
+        }
+      },
+      "CasinoSuite.Poker/1.0.0": {
+        "dependencies": {
+          "DeckOfPlayingCards": "1.1.1"
+        },
+        "runtime": {
+          "lib/net7.0/PokerLibrary.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DeckOfPlayingCards/1.1.1": {
+        "runtime": {
+          "lib/net7.0/DeckOfCardsLibrary.dll": {
+            "assemblyVersion": "1.1.1.0",
+            "fileVersion": "1.1.1.0"
+          }
+        }
+      },
+      "LibreAutomate/1.15.0": {
+        "runtime": {
+          "lib/net8.0-windows7.0/Au.dll": {
+            "assemblyVersion": "1.15.0.0",
+            "fileVersion": "1.15.0.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/Au.DllHost.exe": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/AuCpp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/Au.DllHost.exe": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/AuCpp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/Au.DllHost.exe": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/AuCpp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Microsoft.Win32.SystemEvents/6.0.0": {},
+      "Spectre.Console/0.54.0": {
+        "runtime": {
+          "lib/net8.0/Spectre.Console.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.54.0.0"
+          }
+        }
+      },
+      "System.Drawing.Common/6.0.0": {
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "6.0.0"
+        }
+      },
+      "System.Reflection.Emit/4.7.0": {},
+      "Tesseract/5.2.0": {
+        "dependencies": {
+          "System.Reflection.Emit": "4.7.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Tesseract.dll": {
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.0.0"
+          }
+        }
+      },
+      "Tesseract.Drawing/5.2.0": {
+        "dependencies": {
+          "System.Drawing.Common": "6.0.0",
+          "Tesseract": "5.2.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Tesseract.Drawing.dll": {
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "poker/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CasinoSuite.Poker/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DQnisNez7qJzF1MNf/zeIWdzPkP1DxxRkNR9mc7NO8A3waPH/x93m8EAUPgQu1HCqZe/3Kp72Jr2hROsTMsNvA==",
+      "path": "casinosuite.poker/1.0.0",
+      "hashPath": "casinosuite.poker.1.0.0.nupkg.sha512"
+    },
+    "DeckOfPlayingCards/1.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lSA8agM3SkbhpuSMZ8r/yCijoNE5qIc8p4QsqrwbAuaslObj8+Q71RALTjPA+p2AcA2F2hTZLTn0qVEmhUg+8A==",
+      "path": "deckofplayingcards/1.1.1",
+      "hashPath": "deckofplayingcards.1.1.1.nupkg.sha512"
+    },
+    "LibreAutomate/1.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6MxtZCJQS0wTJu3TIqTQAyXTJoRg681BuesvKNfGw3Sc86v+0Raq3G/8glNZpMFMBr0z9sHxGoHC10XvCpIShQ==",
+      "path": "libreautomate/1.15.0",
+      "hashPath": "libreautomate.1.15.0.nupkg.sha512"
+    },
+    "Microsoft.Win32.SystemEvents/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hqTM5628jSsQiv+HGpiq3WKBl2c8v1KZfby2J6Pr7pEPlK9waPdgEO6b8A/+/xn/yZ9ulv8HuqK71ONy2tg67A==",
+      "path": "microsoft.win32.systemevents/6.0.0",
+      "hashPath": "microsoft.win32.systemevents.6.0.0.nupkg.sha512"
+    },
+    "Spectre.Console/0.54.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-StDXCFayfy0yB1xzUHT2tgEpV1/HFTiS4JgsAQS49EYTfMixSwwucaQs/bIOCwXjWwIQTMuxjUIxcB5XsJkFJA==",
+      "path": "spectre.console/0.54.0",
+      "hashPath": "spectre.console.0.54.0.nupkg.sha512"
+    },
+    "System.Drawing.Common/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NfuoKUiP2nUWwKZN6twGqXioIe1zVD0RIj2t976A+czLHr2nY454RwwXs6JU9Htc6mwqL6Dn/nEL3dpVf2jOhg==",
+      "path": "system.drawing.common/6.0.0",
+      "hashPath": "system.drawing.common.6.0.0.nupkg.sha512"
+    },
+    "System.Reflection.Emit/4.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VR4kk8XLKebQ4MZuKuIni/7oh+QGFmZW3qORd1GvBq/8026OpW501SzT/oypwiQl4TvT8ErnReh/NzY9u+C6wQ==",
+      "path": "system.reflection.emit/4.7.0",
+      "hashPath": "system.reflection.emit.4.7.0.nupkg.sha512"
+    },
+    "Tesseract/5.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YB7feJlrTWSXtK8+WaCcseGSPK/1r2d2FWeKGyndlrPwYClrzTlCoHD4/oQEUjKafmpkWlhTZZ7pxiRJYZgj6w==",
+      "path": "tesseract/5.2.0",
+      "hashPath": "tesseract.5.2.0.nupkg.sha512"
+    },
+    "Tesseract.Drawing/5.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ORuub0AagnAGPjdhO8qNxI6Z+2dXUmqWFy6qSjQ+Wr56SxQiV2jNvGM9Tpluvd7F5vwJeqXEWQnzFvGL6iHfjA==",
+      "path": "tesseract.drawing/5.2.0",
+      "hashPath": "tesseract.drawing.5.2.0.nupkg.sha512"
+    }
+  }
+}

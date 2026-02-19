@@ -1,0 +1,55 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Au.Types;
+using DeckOfCardsLibrary;
+
+// Detect suit by sampling color in the suit area using LibreAutomate screen pixel methods (via reflection)
+class LibreAutomateSuitDetector
+{
+    // Read a pixel color from screen using Au.A via reflection if available, otherwise use Screenshot sampling
+    static Color GetScreenPixel(int x, int y)
+    {
+        try
+        {
+            var aType = Type.GetType("Au.A, Au");
+            if (aType != null)
+            {
+                var mi = aType.GetMethod("ScreenGetPixel", System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static);
+                if (mi != null)
+                {
+                    var val = mi.Invoke(null, new object[] { x, y });
+                    if (val is uint u)
+                    {
+                        int r = (int)(u & 0xFF);
+                        int g = (int)((u >> 8) & 0xFF);
+                        int b = (int)((u >> 16) & 0xFF);
+                        return Color.FromArgb(r, g, b);
+                    }
+                }
+            }
+        }
+        catch { }
+        // Fallback to capture 1x1 bitmap
+        var bmp = Scraper.CaptureRect(new Rectangle(x, y, 1, 1));
+        var c = bmp.GetPixel(0, 0);
+        bmp.Dispose();
+        return c;
+    }
+
+    // Basic suit detection by dominant color: hearts/diamonds -> red-ish; spades/clubs -> black-ish/green
+    public static DeckOfCardsLibrary.Card.Suit DetectSuit(RECT suitArea)
+    {
+        int centerX = (suitArea.left + suitArea.right) / 2;
+        int centerY = (suitArea.top + suitArea.bottom) / 2;
+        Color c = GetScreenPixel(centerX, centerY);
+        // convert to hsv/lightness or just compare
+        if (c.R > 150 && c.G < 120 && c.B < 120) return DeckOfCardsLibrary.Card.Suit.Hearts;
+        if (c.R > 150 && c.G > 50 && c.B < 100) return DeckOfCardsLibrary.Card.Suit.Diamonds;
+        if (c.R < 100 && c.G < 100 && c.B < 100) return DeckOfCardsLibrary.Card.Suit.Spades;
+        return DeckOfCardsLibrary.Card.Suit.Clubs;
+    }
+}

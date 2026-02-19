@@ -1,0 +1,32 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Au.Types;
+
+class TableCardSearcher
+{
+    public RECT cardArea { get; set; }
+    public RECT suitArea { get; set; }
+    public RECT rankArea { get; set; }
+
+    public TableCardSearcher(int c)//todo
+    {
+        switch (c) {
+            case 0:
+                cardArea = RECT.FromLTRB(330,568,384,641);
+                suitArea = RECT.FromLTRB(345,583,358,600);
+                rankArea = RECT.FromLTRB(358,608,379,638);
+                break;
+            case 1:
+                break;
+            case 2:
+                break;
+            case 3:
+                break;
+            case 4:
+                break;
+        }
+    }
+}

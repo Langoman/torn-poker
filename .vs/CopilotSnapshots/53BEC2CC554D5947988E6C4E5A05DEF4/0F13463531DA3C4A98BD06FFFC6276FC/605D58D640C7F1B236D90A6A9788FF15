@@ -1,0 +1,100 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Au.Types;
+using DeckOfCardsLibrary;
+
+class TableOcrImpl : ITableOcr
+{
+    private readonly TesseractTableOcr _tess;
+    private readonly TableCardSearcher[] _searchers;
+
+    public TableOcrImpl()
+    {
+        _tess = new TesseractTableOcr();
+        _searchers = new TableCardSearcher[5];
+        for (int i = 0; i < 5; i++) _searchers[i] = new TableCardSearcher(i);
+    }
+
+    public List<CardInfo> GetTableCards()
+    {
+        var res = new List<CardInfo>();
+        for (int i = 0; i < 5; i++)
+        {
+            var s = _searchers[i];
+            var bmpRank = s.CaptureRankBitmap();
+            var raw = _tess.Recognize(bmpRank).Trim();
+            bmpRank.Dispose();
+            int rank = ParseRank(raw);
+            var suit = LibreAutomateSuitDetector.DetectSuit(s.suitArea);
+            res.Add(new CardInfo { Rank = rank, Suit = suit, Area = s.cardArea });
+        }
+        return res;
+    }
+
+    public List<CardInfo> GetHandCards()
+    {
+        // assuming first two searchers correspond to hand in this simple implementation
+        var res = new List<CardInfo>();
+        for (int i = 0; i < 2; i++)
+        {
+            var s = _searchers[i];
+            var bmpRank = s.CaptureRankBitmap();
+            var raw = _tess.Recognize(bmpRank).Trim();
+            bmpRank.Dispose();
+            int rank = ParseRank(raw);
+            var suit = LibreAutomateSuitDetector.DetectSuit(s.suitArea);
+            res.Add(new CardInfo { Rank = rank, Suit = suit, Area = s.cardArea });
+        }
+        return res;
+    }
+
+    public float GetPotValue()
+    {
+        // placeholder: capture area near center-bottom; user will set coords later.
+        var bmp = Scraper.CaptureScreen();
+        // TODO: crop to pot area; for now try full screen OCR numbers
+        var txt = _tess.Recognize(bmp);
+        bmp.Dispose();
+        var digits = new string(txt.Where(c => char.IsDigit(c) || c == '.').ToArray());
+        if (float.TryParse(digits, out float v)) return v;
+        return 0f;
+    }
+
+    public float GetCallValue()
+    {
+        // placeholder similar to GetPotValue
+        var bmp = Scraper.CaptureScreen();
+        var txt = _tess.Recognize(bmp);
+        bmp.Dispose();
+        var digits = new string(txt.Where(c => char.IsDigit(c) || c == '.').ToArray());
+        if (float.TryParse(digits, out float v)) return v;
+        return 0f;
+    }
+
+    public List<ButtonInfo> GetAvailableButtons()
+    {
+        // placeholder - user will configure button areas later. Return empty list.
+        return new List<ButtonInfo>();
+    }
+
+    int ParseRank(string raw)
+    {
+        raw = raw.Replace("\n", "").Replace("\r", "").Trim();
+        if (raw.Length == 0) return 0;
+        raw = raw.ToUpper();
+        if (raw == "A") return 14;
+        if (raw == "K") return 13;
+        if (raw == "Q") return 12;
+        if (raw == "J") return 11;
+        if (raw == "T" || raw == "10") return 10;
+        if (int.TryParse(raw, out int v)) return v;
+        // try to find digits inside
+        var digits = new string(raw.Where(c => char.IsDigit(c)).ToArray());
+        if (int.TryParse(digits, out v)) return v;
+        return 0;
+    }
+}
